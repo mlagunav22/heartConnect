@@ -8,7 +8,7 @@
     flex-direction: column;
     margin: 10px;
     min-height: 630px;
-    background-color: #1d1c1c;
+    background-color: var(--color-surface-2);
     padding: 20px;
     border-radius: 10px;
     color: white;
@@ -117,7 +117,7 @@
     justify-content: center;
     border-radius: 10px;
     overflow: hidden;
-    background-color: #1d1c1c;
+    background-color: var(--color-surface-2);
     position: relative;
     width: 180px; 
     height: 200px; 
@@ -187,13 +187,13 @@
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
-    background: linear-gradient(to right, #ff416c, #ff4b2b); 
+    background: linear-gradient(to right, #d81b60, #e8433f); 
     color: white;
     cursor: pointer;
 }
 
 .save-all-button:hover {
-    background: linear-gradient(to right, #ff4b2b, #ff416c); 
+    background: linear-gradient(to right, #e8433f, #d81b60); 
 }
 
 .save-all-button:focus {

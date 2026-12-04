@@ -1,86 +1,92 @@
 .login-container {
     display: flex;
     justify-content: center;
-    align-items: center;
-    width: 700px;
-    height: 300px;
-    margin: 30px auto;
-    padding: 20px;
-    border-radius: 5px;
+    align-items: stretch;
+    width: 100%;
+    max-width: 760px;
+    min-height: 330px;
+    margin: 20px auto 8px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--color-border);
 }
 
 .welcome-message {
-    text-align: center;
-    background-image: url('https://imgs.search.brave.com/j3ojIFMg7nbOypiu_buS85UGHrcQ9uFJ0BIUpKGfYXU/rs:fit:860:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTQz/MDE0Mjg3MC9lcy9m/b3RvL2pvdmVuLXVz/YW5kby11bmEtYXBs/aWNhY2klQzMlQjNu/LWRlLWNpdGFzLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz04/c2o4WmU3YnR4eUVT/RDlEOEJPX3puYndJ/Ry0wcHNtNzFaVUNV/SXplblRFPQ');
-    background-size: cover; 
-    background-position: center; 
-    background-repeat: no-repeat;
-    color: white; 
-    padding: 98px; 
-    background-color: rgba(0, 0, 0, 0.4);
-    background-blend-mode: multiply;
-}
-
-.login-form {
-    width: 260px;
-    padding: 75px;
-    background-color: rgba(255, 255, 255, 0.625);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.login-container h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.login-container form {
+    flex: 1;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 32px;
+    color: #fff;
+    background:
+        radial-gradient(260px 200px at 20% 0%, rgba(255, 255, 255, 0.22), transparent 70%),
+        var(--gradient-brand);
 }
 
-.login-container form div {
-    margin-bottom: 10px;
+.welcome-message h2 { margin: 0 0 8px; font-size: 1.7rem; }
+.welcome-message p { margin: 0; opacity: 0.92; }
+
+.login-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px;
+    background-color: var(--color-surface);
 }
+
+.login-container form { display: flex; flex-direction: column; }
+.login-container form div { margin-bottom: 12px; }
 
 .login-container form label {
     display: block;
-    margin-bottom: 5px;
-    color: black;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--color-text-2);
 }
 
-.login-container form input {
+input, select, textarea {
     width: 100%;
-    padding: 5px;
-    border: 1px solid #ccc;
-    border-radius: 3px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    color: var(--color-text);
+    background: var(--color-surface-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(255, 138, 76, 0.22);
 }
 
 .login-container form button {
     width: 100%;
-    padding: 10px;
-    background-color: #007bff;
-    color: white;
+    margin-top: 4px;
+    padding: 13px;
+    background-image: var(--gradient-brand);
+    color: #fff;
+    font-family: var(--font-body);
+    font-weight: 700;
     border: none;
-    border-radius: 3px;
+    border-radius: 999px;
     cursor: pointer;
+    transition: filter 0.2s, transform 0.15s;
 }
 
-.login-container form button:hover {
-    background-color: #0056b3;
-}
+.login-container form button:hover { filter: brightness(1.08); transform: translateY(-1px); }
 
-@media (max-width: 1000px) {
-    .login-container {
-        width: 90%; 
-        height: auto; 
-    }
+.forgot-password { margin-top: 14px; font-size: 0.88rem; text-align: center; }
+.forgot-password a { color: var(--color-text-2); }
+.forgot-password a:hover { color: var(--color-accent); }
 
-    .welcome-message {
-        padding: 28px; 
-    }
-
-    .login-form {
-        width: 90%; 
-        padding: 35px; 
-    }
+@media (max-width: 760px) {
+    .login-container { flex-direction: column; min-height: 0; }
+    .welcome-message { padding: 22px; }
+    .login-form { padding: 24px; }
 }

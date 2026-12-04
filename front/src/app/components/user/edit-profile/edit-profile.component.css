@@ -39,12 +39,12 @@
 }
 
 .form-field.is-active-field input {
-  color: #007bff;
+  color: var(--color-primary);
   font-weight: bold; 
 }
 
 .update-button {
-  background-color: #007bff;
+  background-color: var(--color-primary);
   color: white; 
   padding: 10px 20px; 
   border: none;
@@ -55,9 +55,9 @@
 }
 
 .update-button:hover {
-  background-color: #0056b3; 
+  background-color: var(--color-primary-hover); 
 }
 
 .update-button:active {
-  background-color: #004085; 
+  background-color: var(--color-primary-hover); 
 }

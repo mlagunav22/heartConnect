@@ -16,7 +16,7 @@ button {
     display: flex;
     flex-direction: column;
     margin-right: 20px;
-    background-color: #1c1c1c;
+    background-color: var(--color-surface-2);
     padding: 10px;
     border-radius: 10px;
 }
@@ -48,7 +48,7 @@ button {
 }
 
 .table-card {
-    background-color: #1c1c1c;
+    background-color: var(--color-surface-2);
     border-radius: 10px;
     padding: 20px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -77,11 +77,11 @@ th {
 }
 
 tr:nth-child(even) {
-    background-color: #0f0f0f;
+    background-color: var(--color-surface);
 }
 
 button {
-    background-color: #f44336;
+    background-color: var(--color-error);
     color: white;
     padding: 5px 10px;
     border: none;
@@ -95,7 +95,7 @@ button:hover {
 
 .insertUser {
     border-radius: 10px;
-    background-color: #1c1c1c;
+    background-color: var(--color-surface-2);
     padding: 25px;
     margin: 10px;
 }
