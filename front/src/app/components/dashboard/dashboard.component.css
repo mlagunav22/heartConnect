@@ -21,7 +21,7 @@
     flex: 1; 
     padding: 20px; 
     box-sizing: border-box;  
-    background-color: #232323;
+    background-color: var(--color-surface-2);
     margin-right: 10px;
     border-radius: 40px;
     color: white;
@@ -31,7 +31,7 @@
     flex: 2; 
     padding: 20px; 
     box-sizing: border-box; 
-    background-color: #232323;
+    background-color: var(--color-surface-2);
     margin-left: 10px;
     margin-right: 20px;
     border-radius: 40px;
@@ -40,17 +40,69 @@
 
 .info-user {
     align-items: center;
-    background-color: #131313;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
     padding: 20px;
     margin-top: 20%;
-    border-radius: 10px;
+    border-radius: var(--radius-md);
 }
 
 .card-user {
-    background-color: #0b0b0b;
+    background-color: var(--color-surface-3);
+    border: 1px solid var(--color-border);
     margin: 20px;
-    padding: 20px;
-    border-radius: 10px;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+.card-user img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--color-primary);
+}
+
+.card-user p {
+    margin: 10px 0 0;
+}
+
+.card-user p:first-of-type {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+}
+
+.card-user p + p {
+    color: var(--color-text-2);
+    font-size: 0.9rem;
+}
+
+.card-user button {
+    margin: 16px 4px 0;
+    padding: 9px 18px;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card-user button:hover:not(:disabled) {
+    background: var(--color-surface-2);
+}
+
+.card-user button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.card-user button:last-of-type {
+    background-image: var(--gradient-brand);
+    border-color: transparent;
 }
 
 section {
@@ -62,7 +114,7 @@ section {
 }
 
 .card {
-    background-color: #1c1c1c;
+    background-color: var(--color-surface-2);
     color: white;
     width: 360px; 
     box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); 

@@ -8,7 +8,7 @@
     flex-direction: column;
     margin: 10px;
     min-height: 630px;
-    background-color: #1d1c1c;
+    background-color: var(--color-surface-2);
     padding: 20px;
     border-radius: 10px;
     color: white;
@@ -42,7 +42,7 @@ button {
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
-    background-image: linear-gradient(0deg, rgba(185,255,155, 0.15) 0%,rgba(255,255,255, 0.15) 100%),linear-gradient(90deg, rgb(0,0,0),rgb(255,0,0));
+    background-image: var(--gradient-brand);
     background-size: cover;
     background-position: center; 
     background-repeat: no-repeat; 
