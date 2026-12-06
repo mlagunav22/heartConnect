@@ -1,4 +1,8 @@
 export const environment = {
+    // Clave de la API de Google Maps (JavaScript API). Déjala vacía en el repositorio:
+    // pon la tuya solo en tu copia local y restringe la clave por referente HTTP.
+    googleMapsApiKey: '',
+
     /*
     ------------------------
     -       Servidor         -

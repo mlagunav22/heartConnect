@@ -4,6 +4,17 @@ const path = require('path');
 const AssetsModel = require("../database/assetsConnection");
 const conx = new AssetsModel();
 
+const crypto = require('crypto');
+
+const EXTENSIONES_PERMITIDAS = ['.jpg', '.jpeg', '.png', '.webp', '.gif'];
+
+// Nombre aleatorio y con extensión de imagen permitida: nunca se usa el nombre que envía el cliente.
+const nombreSeguro = (file) => {
+  const ext = path.extname(file.name || '').toLowerCase();
+  if (!EXTENSIONES_PERMITIDAS.includes(ext) || !String(file.mimetype || '').startsWith('image/')) return null;
+  return `${Date.now()}-${crypto.randomBytes(6).toString('hex')}${ext}`;
+};
+
 const showAssetsUser = async (req, res = response) => {
   try {
     const assets = await conx.getAssetsOfUser(req.params.id);
@@ -48,7 +59,10 @@ const updatePhotoProfile = async (req, res = response) => {
     }
 
     const file = req.files.photo_profile;
-    const fileName = file.name;
+    const fileName = nombreSeguro(file);
+    if (!fileName) {
+      return res.status(400).json({ msg: 'Solo se admiten imágenes JPG, PNG, WEBP o GIF.' });
+    }
     const uploadDir = path.join(__dirname, './../../front/src/assets/uploads/photo_profile/');
     const uploadPath = path.join(uploadDir, fileName);
     const relativePath = `assets/uploads/photo_profile/${fileName}`;
@@ -85,9 +99,10 @@ console.log(userId)
     }
 
     const file = req.files.file;
-    console.log('objeto', file)
-    const fileName = file.name;
-    console.log('nombre', fileName)
+    const fileName = nombreSeguro(file);
+    if (!fileName) {
+      return res.status(400).json({ msg: 'Solo se admiten imágenes JPG, PNG, WEBP o GIF.' });
+    }
     const uploadDir = path.join(__dirname, './../../front/src/assets/uploads/photo_profile/');
     const uploadPath = path.join(uploadDir, fileName);
     const relativePath = `assets/uploads/photo_profile/${fileName}`;
