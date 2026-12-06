@@ -1,7 +1,8 @@
 .sidebar {
+    border-right: 1px solid var(--color-border);
     width: 25%; 
     height: 100vh; 
-    background-color: #111111;
+    background-color: var(--color-surface);
     color: #fff;
     display: flex;
     flex-direction: column; 
@@ -70,7 +71,7 @@ nav {
 }
 
 .sidebar-content ul li a:hover {
-    background-color: #333333; 
+    background-color: var(--color-surface-3); 
 }
 
 @media (max-width: 600px) {
@@ -84,7 +85,7 @@ nav {
 .opciones-dropdown {
     display: none;
     position: absolute;
-    background-color: #0c0c0c;
+    background-color: var(--color-surface);
     min-width: 160px;
     box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
     z-index: 1;
@@ -113,4 +114,46 @@ nav {
     font-size: 16px;
     border: none;
     cursor: pointer;
+}
+
+
+/* ───────── Rediseño del menú lateral ───────── */
+.sidebar { min-width: 240px; max-width: 320px; padding: 24px 12px; }
+.sidebar-content img { margin-bottom: 0; }
+.sidebar-content > a { margin: 0 0 28px 12px; align-self: flex-start; }
+
+.sidebar-content ul li { margin-bottom: 4px; }
+
+.sidebar-content ul li a,
+.opciones-label {
+    border-radius: var(--radius-sm);
+    color: var(--color-text-2);
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-content ul li a p,
+.opciones-label p { margin: 0; }
+
+.sidebar-content ul li a:hover,
+.opciones-label:hover {
+    background-color: var(--color-surface-3);
+    color: var(--color-text);
+}
+
+.sidebar-content ul li a.active,
+.sidebar-content ul li a:focus-visible { background-color: rgba(216, 27, 96, 0.22); color: #fff; }
+
+.opciones-dropdown {
+    background-color: var(--color-surface-3);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+    padding: 6px;
+}
+
+.opciones-dropdown a { border-radius: 8px; color: var(--color-text); cursor: pointer; }
+.opciones-dropdown a:hover { background: rgba(255, 255, 255, 0.08); }
+
+@media (max-width: 600px) {
+    .sidebar { min-width: 0; max-width: none; padding: 12px; }
 }

@@ -4,6 +4,8 @@
   "description": "",
   "main": "app/app.js",
   "scripts": {
+    "start": "node app/app.js",
+    "dev": "nodemon app/app.js",
     "test": "jest",
     "refresh": "npx sequelize-cli db:migrate:undo:all && npx sequelize-cli db:migrate && npx sequelize-cli db:seed:all",
     "deploy-db": "npx sequelize-cli db:migrate && npx sequelize-cli db:seed:all"

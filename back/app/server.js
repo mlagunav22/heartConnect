@@ -65,7 +65,9 @@ class Server {
     this.app.use( fileUpload({
       useTempFiles : true,
       tempFileDir : '/tmp/',
-      createParentPath: true
+      createParentPath: true,
+      limits: { fileSize: 5 * 1024 * 1024 },
+      abortOnLimit: true
   }));
   }
 

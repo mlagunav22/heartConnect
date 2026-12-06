@@ -98,7 +98,7 @@
 - **Cuerpo de la solicitud**:
 ```json 
 { 
-    "email": "marinalaguna2004@gmail.com" 
+    "email": "demo@heartconnect.com" 
 }
 ```
 
@@ -143,7 +143,7 @@
 - **Cuerpo de la solicitud**:
 ```json 
 { 
-    "email": "marinalaguna2004@gmail.com"
+    "email": "demo@heartconnect.com"
 }
 ```
 
@@ -156,7 +156,7 @@
 {
     "firstName": "Juanvfdvfbv",
     "lastName": "Pvfvfvdférez",
-    "email": "marinalaguna2004@gmail.com",
+    "email": "demo@heartconnect.com",
     "born_date": "1990-05-15",
     "domicile": "Calle Principal 123",
     "phone_number": "+1234567890",
@@ -184,7 +184,7 @@
 {
     "firstName": "Juanvfdvfbv",
     "lastName": "Pvfvfvdférez",
-    "email": "marinalaguna2004@gmail.com",
+    "email": "demo@heartconnect.com",
     "born_date": "1990-05-15",
     "domicile": "Calle Principal 123",
     "phone_number": "+1234567890",

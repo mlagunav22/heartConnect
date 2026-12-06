@@ -1,0 +1,13 @@
+node_modules/
+.env
+credenciales.txt
+.angular/
+dist/
+
+# Fotos subidas durante las pruebas: no se versionan.
+# Solo se conservan las 21 de ejemplo (0.jpg ... 20.jpg) que usan los seeders.
+front/src/assets/uploads/photos/
+front/src/assets/uploads/photo_profile/*
+!front/src/assets/uploads/photo_profile/[0-9].jpg
+!front/src/assets/uploads/photo_profile/1[0-9].jpg
+!front/src/assets/uploads/photo_profile/20.jpg

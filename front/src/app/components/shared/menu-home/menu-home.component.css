@@ -1,105 +1,20 @@
 .header-container {
-    background-color: #111111;
-    color: #fff;
-    padding: 20px 0;
-    text-align: center;
+    background-color: rgba(27, 16, 25, 0.85);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text);
+    padding: 16px 0;
 }
 
 .header-content {
-    width: 80%;
+    width: 88%;
+    max-width: 1200px;
     margin: 0 auto;
-    display: flex; 
-    justify-content: space-between; 
-    align-items: center; 
-}
-
-.header-content img {
-    margin-right: 20px; 
-}
-
-.header-content ul {
-    list-style-type: none; 
-    display: flex; 
-    justify-content: center; 
-}
-
-.header-content ul li {
-    margin-right: 30px; 
-}
-
-.header-content ul li a {
-    color: #fff;
-    text-decoration: none;
-}
-
-.header-content ul li a:hover {
-    text-decoration: underline;
-}
-
-.header-content button {
-    width: 300px; 
-    padding: 10px; 
-    border-radius: 20px; 
-    border: none;
-    color: #000000;
-    font-size: 17px;
-    font-weight: bold;
-    cursor: pointer; 
-    transition: all 0.3s ease;
-
-    background-image: linear-gradient(0deg, rgba(185,255,155, 0.15) 0%,rgba(255,255,255, 0.15) 100%),linear-gradient(90deg, rgb(0,0,0),rgb(255,0,0));
-    background-size: cover;
-    background-position: center; 
-    background-repeat: no-repeat; 
-    color: #ffffff; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 @media (max-width: 600px) {
-    .header-content {
-        width: 95%; 
-        flex-direction: column; 
-    }
-
-    .header-content img {
-        margin-bottom: 20px; 
-    }
-
-    .header-content ul {
-        justify-content: flex-start; 
-    }
-
-    .header-content ul li {
-        margin-bottom: 5px; 
-    }
-}
-
-@media (min-width: 600px) and (max-width: 900px) {
-    .header-content {
-        width: 95%;
-        flex-direction: column; 
-    }
-
-    .header-content img {
-        margin-bottom: 20px;
-    }
-
-    .header-content ul {
-        justify-content: flex-start;
-    }
-
-    .header-content ul li {
-        margin-bottom: 5px;
-    }
-}
-
-@media (min-width: 900px) {
-    .header-content {
-        width: 80%; 
-    }
-}
-
-@media (min-width: 1024px) {
-    .header-content {
-        width: 70%; 
-    }
+    .header-content { width: 92%; }
+    :host ::ng-deep .hc-logo span { font-size: 1.3rem; }
 }

@@ -1,78 +1,25 @@
 .footer-container {
-    background-color: #111111;
-    color: #fff;
-    padding: 20px 0;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-2);
+    padding: 18px 0;
     text-align: center;
     position: fixed;
     bottom: 0;
     width: 100%;
+    font-size: 0.9rem;
 }
 
-.footer-content {
-    width: 80%;
-    margin: 0 auto;
-}
+.footer-content { width: 80%; margin: 0 auto; }
+.footer-content p { margin: 0 0 8px; }
 
-.footer-content p {
-    margin-bottom: 10px;
-}
+.footer-content nav ul { list-style-type: none; padding: 0; margin: 0; }
+.footer-content nav ul li { display: inline; margin: 0 8px; }
 
-.footer-content nav ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
-}
+.footer-content nav ul li a { color: var(--color-text-2); text-decoration: none; }
+.footer-content nav ul li a:hover { color: var(--color-text); text-decoration: underline; }
 
-.footer-content nav ul li {
-    display: inline;
-    margin-right: 10px;
-}
-
-.footer-content nav ul li a {
-    color: #fff;
-    text-decoration: none;
-}
-
-.footer-content nav ul li a:hover {
-    text-decoration: underline;
-}
-
-/* Estilos para pantallas pequeñas (menos de 600px de ancho) */
 @media (max-width: 600px) {
-    
-    .footer-content {
-        width: 95%; 
-    }
-
-    .footer-content nav ul li {
-        display: block; 
-        margin-bottom: 5px; 
-    }
-
-    .footer-content nav ul li a {
-        display: block;
-        padding: 5px 0; 
-    }
-}
-
-/* Estilos para pantallas medianas (entre 600px y 900px de ancho) */
-@media (min-width: 600px) and (max-width: 900px) {
-    .footer-content {
-        width: 90%;
-    }
-    
-}
-
-/* Estilos para pantallas grandes (más de 900px de ancho) */
-@media (min-width: 900px) {
-    .footer-content {
-        width: 80%; 
-    }
-}
-
-/* Estilos para pantallas extra grandes (por ejemplo, 1024px de ancho o más) */
-@media (min-width: 1024px) {
-    .footer-content {
-        width: 70%; 
-    }
+    .footer-content { width: 95%; }
+    .footer-content nav ul li { display: block; margin-bottom: 5px; }
 }
