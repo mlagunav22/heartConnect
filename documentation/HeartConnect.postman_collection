@@ -56,7 +56,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\r\n    \"email\": \"marinalaguna2004@gmail.com\"\r\n}",
+							"raw": "{\r\n    \"email\": \"demo@heartconnect.com\"\r\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -85,7 +85,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\r\n    \"firstName\": \"Juanvfdvfbv\",\r\n    \"lastName\": \"Pvfvfvdférez\",\r\n    \"email\": \"marinalaguna2004@gmail.com\",\r\n    \"born_date\": \"1990-05-15\",\r\n    \"domicile\": \"Calle Principal 123\",\r\n    \"phone_number\": \"+1234567890\",\r\n    \"roles\": [\"usuario\"],\r\n    \"active\": true\r\n}\r\n",
+							"raw": "{\r\n    \"firstName\": \"Juanvfdvfbv\",\r\n    \"lastName\": \"Pvfvfvdférez\",\r\n    \"email\": \"demo@heartconnect.com\",\r\n    \"born_date\": \"1990-05-15\",\r\n    \"domicile\": \"Calle Principal 123\",\r\n    \"phone_number\": \"+1234567890\",\r\n    \"roles\": [\"usuario\"],\r\n    \"active\": true\r\n}\r\n",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -550,7 +550,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n    \"email\": \"marinalaguna2004@gmail.com\"\r\n}",
+					"raw": "{\r\n    \"email\": \"demo@heartconnect.com\"\r\n}",
 					"options": {
 						"raw": {
 							"language": "json"

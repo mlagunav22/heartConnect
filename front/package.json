@@ -4,6 +4,8 @@
   "description": "This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.0.",
   "main": "index.js",
   "scripts": {
+    "start": "ng serve",
+    "build": "ng build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -18,7 +20,7 @@
     "@angular/compiler-cli": "^17.3.1",
     "@angular/core": "^17.3.1",
     "@angular/forms": "^17.3.1",
-    "@angular/google-maps": "^18.0.2",
+    "@angular/google-maps": "~17.3.10",
     "@angular/material": "^17.3.1",
     "@angular/platform-browser": "^17.3.1",
     "@angular/platform-browser-dynamic": "^17.3.1",
